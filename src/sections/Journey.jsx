@@ -146,7 +146,7 @@ const experiences = [
 
     icon: Trophy,
     featured: true,
-    current: true,
+    current: false,
   },
   {
     year: "2026 — Present",
@@ -304,6 +304,19 @@ export const Journey = () => {
                       <p className="mt-5 leading-8 text-slate-700">
                         {exp.description}
                       </p>
+
+                      {exp.link &&
+                        exp.title === "Junior Research Fellow" && (
+                          <a
+                            href={exp.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-primary mt-4 inline-flex items-center gap-2 text-sm font-medium hover:underline"
+                          >
+                            {exp.linkText}
+                            <ArrowUpRight className="h-4 w-4" />
+                          </a>
+                      )}
 
                       {/* TAGS */}
                       <div className="mt-6 flex flex-wrap gap-2.5">
