@@ -153,10 +153,10 @@ const experiences = [
     title: "Junior Research Fellow",
   
     organization:
-      "IIIT Kottayam • Culture–Language–Life Computing (CLC) Lab",
+      "IIIT Kottayam • Culture Language Life Computing Lab",
   
     description:
-      "Working on the DST-SHRI funded project 'Interpretation and Analysis of Kathakali Mudra—A Computational Approach', focusing on computer vision, human pose estimation, gesture recognition, and AI-driven cultural computing.",
+      "Working on the DST-SHRI funded project 'Interpretation and Analysis of Kathakali Mudra: A Computational Approach,' focusing on computer vision, human pose estimation, gesture recognition, and AI-driven cultural computing.",
   
     technologies: [
       "Computer Vision",
@@ -165,6 +165,10 @@ const experiences = [
       "PyTorch",
       "Research",
     ],
+
+    link: "https://clclab.iiitkottayam.ac.in/",
+
+    linkText: "Visit CLC Lab",
   
     icon: Microscope,
     featured: true,
