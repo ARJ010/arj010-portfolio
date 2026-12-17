@@ -166,7 +166,7 @@ const experiences = [
       "Research",
     ],
 
-    link: "https://clclab.iiitkottayam.ac.in/",
+    link: "https://clc.iiitkottayam.ac.in/",
 
     linkText: "Visit CLC Lab",
   
