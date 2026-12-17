@@ -54,10 +54,10 @@ export const About = () => {
               </span>
             </div>
             <h2 className="animate-fade-in animation-delay-100 text-secondary-foreground max-w-[720px] text-3xl sm:text-4xl md:text-[3.7rem] leading-[1.08] font-bold">
-              Intelligent systems,
+              Building intelligent systems,
               <span className="font-serif font-normal text-slate-700 italic">
                 {" "}
-                built with purpose.
+                through AI & research.
               </span>
             </h2>
             
