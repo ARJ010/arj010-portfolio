@@ -70,7 +70,7 @@ export const Hero = () => {
               <p className="mb-4 text-base text-slate-500 sm:text-lg">
                 Hello, I'm
               </p>
-
+            
               <h1
                 className="leading-[0.92] font-black tracking-[-0.055em] text-[#1A1C24] lg:tracking-[-0.065em]"
                 style={{
@@ -79,23 +79,22 @@ export const Hero = () => {
               >
                 ABHINAV RAJ
               </h1>
-
+            
               <div className="mt-4 text-[1.4rem] leading-tight font-medium text-slate-700 sm:text-[1.8rem] md:text-[2rem] lg:text-[2.15rem] xl:text-[2.8rem]">
                 Building Intelligent Systems &
                 <br />
                 <span className="text-primary glow-text">
-                  Scalable Applications
+                  AI Research for Real-World Impact
                 </span>
               </div>
-
+            
               <p className="mt-6 max-w-[650px] text-[0.95rem] leading-7 text-slate-600 sm:text-[1rem] md:text-[1.05rem]">
-                Integrated M.Sc. Computer Science (AI/ML)
-                First Class with Distinction graduate and UGC-NET qualified
-                researcher focused on building intelligent,
-                real-time AI systems and scalable
-                applications using TensorFlow, PyTorch,
-                Django, and modern machine learning
-                workflows.
+                Junior Research Fellow at IIIT Kottayam's Culture–Language–Life Computing
+                (CLC) Lab and an Integrated M.Sc. Computer Science (AI/ML) graduate with
+                First Class with Distinction. UGC-NET qualified researcher focused on
+                computer vision, edge AI, and multimodal intelligent systems, building
+                scalable AI applications using TensorFlow, PyTorch, Django, and modern
+                machine learning workflows.
               </p>
             </div>
 
