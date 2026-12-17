@@ -2,36 +2,36 @@ import {
   Code2,
   Lightbulb,
   Rocket,
-  Users,
+  Cpu,
 } from "lucide-react";
 
 const highlights = [
   {
     icon: Code2,
-    title: "AI/ML Systems",
+    title: "AI & Computer Vision",
     description:
-      "Building intelligent systems using machine learning, deep learning, biosignal processing, and real-time inference workflows.",
+      "Developing intelligent systems using computer vision, deep learning, edge AI, and multimodal machine learning for real-world applications.",
   },
 
   {
     icon: Rocket,
-    title: "Full-Stack Development",
+    title: "Full-Stack Engineering",
     description:
-      "Developing scalable applications using Django, React, databases, and modern engineering practices.",
+      "Building scalable AI-powered web applications using Django, React, modern databases, APIs, and production-ready software practices.",
   },
 
   {
     icon: Lightbulb,
     title: "Research & Innovation",
     description:
-      "Exploring benchmark replication, experimentation, and intelligent system design through research-driven implementation.",
+      "Conducting research in cultural computing, human pose estimation, gesture recognition, and intelligent systems at IIIT Kottayam's CLC Lab.",
   },
 
   {
-    icon: Users,
-    title: "Real-World Solutions",
+    icon: Cpu,
+    title: "Impact-Driven Solutions",
     description:
-      "Creating deployable systems that solve practical academic and organizational problems with measurable impact.",
+      "Transforming research into deployable solutions that solve practical challenges in healthcare, culture, education, and industry.",
   },
 ];
 
@@ -57,40 +57,40 @@ export const About = () => {
               Engineering intelligent systems,
               <span className="font-serif font-normal text-slate-700 italic">
                 {" "}
-                powered by research & innovation.
+                driven by research and real-world impact.
               </span>
             </h2>
+            
             <div className="text-muted-foreground animate-fade-in animation-delay-200 max-w-[680px] space-y-5 text-[1.02rem] leading-8">
               <p>
-                I’m an Integrated M.Sc. Computer Science
-                (AI/ML) graduate and UGC-NET
-                qualified researcher focused on building
-                intelligent, scalable, and real world AI
-                systems.
+                I'm a Junior Research Fellow at IIIT Kottayam's
+                Culture–Language–Life Computing (CLC) Lab and an
+                Integrated M.Sc. Computer Science (AI/ML) graduate with
+                First Class with Distinction. As a UGC-NET qualified
+                researcher, I build AI systems that bridge academic
+                research and real-world deployment.
               </p>
-
+            
               <p>
-                My work spans machine learning, deep
-                learning, biosignal processing, and full
-                stack development, combining research and
-                engineering to create systems that are
-                practical, efficient, and impactful.
+                My interests span computer vision, deep learning,
+                intelligent systems, edge AI, and full-stack software
+                engineering. I enjoy designing scalable solutions that
+                combine robust research with practical implementation.
               </p>
-
+            
               <p>
-                From real time EMG gesture recognition to
-                workflow automation systems, I enjoy solving
-                meaningful problems through AI, software
-                engineering, and intelligent system design.
+                My work ranges from biosignal-based gesture recognition
+                and cultural computing to AI-powered web applications,
+                with a focus on creating technology that is efficient,
+                interpretable, and impactful.
               </p>
             </div>
-
+            
             <div className="glass border-primary/5 animate-fade-in animation-delay-300 rounded-4xl border p-6">
               <p className="text-base leading-8 font-medium text-slate-700 italic md:text-lg">
-                “The best technology is not just
-                intelligent. It solves real problems,
-                creates meaningful impact, and quietly
-                improves the way people work.”
+                "The best AI doesn't just demonstrate intelligence—it
+                transforms research into technology that makes a
+                meaningful difference."
               </p>
             </div>
           </div>
